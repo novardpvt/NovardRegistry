@@ -1,0 +1,16 @@
+{
+  "key": "HWdwP-03AeDDLT6OEpzWJWSbP2do1ZihIl5-x7bYiCg",
+  "payload": {
+    "customer": "Vaidehi prints",
+    "expires": "2027-06-22T23:59:59Z",
+    "features": [
+      "testing"
+    ],
+    "issued": "2026-12-22T06:13:20Z",
+    "license_id": "C864D053-1BF54316-D0EFF202-3F6F6D54",
+    "product": "Novard Desk",
+    "type": "novard.lic",
+    "v": 1
+  },
+  "sig": "ooDMEW0bPszkxNdKPK9WEnPPgxDaJeZ-46PNPlPp4jy2BFyZzjEPl-poyR5TW1AlpY_QenpQ5rROnarDVSVoBQ"
+}
