@@ -5,7 +5,7 @@
       "05120747e14c2f17cdfcd5f951d30ed0c2f58560ebe59dd607422421bd7989af": {
         "activated": "2026-12-22T08:00:22Z",
         "device_key": "sW0P_WrJS1pmPasU5TW_vISxQXxunGB7VEwBrpnzfww",
-        "expires": "2027-06-22T23:59:59Z",
+        "expires": "2028-06-22T23:59:59Z",
         "fingerprint_hash": "c3c1a0dcc8e397df5611a73f95c70942a66ae2e6fa83c45c31d603dee20ca288",
         "fingerprint_parts": {
           "cpu": "f915fcbddceb16d32c421ea1711684c74386892c413ec13105ebc3c70bc7d449",
@@ -17,13 +17,13 @@
         },
         "product": "Novard Desk",
         "status": "active",
-        "updated": "2026-12-22T08:00:22Z"
+        "updated": "2026-12-22T08:07:26Z"
       }
     },
-    "seq": 1,
-    "signed_at": "2026-12-22T08:00:22Z",
+    "seq": 2,
+    "signed_at": "2026-12-22T08:07:26Z",
     "type": "novard.registry",
     "v": 1
   },
-  "sig": "gaf_PpFpFamKzalvg8URYwdmolds9mbu5FYWAtT7jQ_X-a_d8sRXQn0xcHDnd9h7QGx4-ZOI-N59tCRISzqqAQ"
+  "sig": "4I0WIY445CxU3wx_g9Y6SSHqBwbjPSE-eZle20GUDQHfdIuQjUl9syvLPaJ25zcLpEPvQuMMjLVc4n14iEHGCw"
 }
