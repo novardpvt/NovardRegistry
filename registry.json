@@ -10,12 +10,35 @@
         "product": "Novard Desk",
         "status": "revoked",
         "updated": "2026-12-23T05:25:13Z"
+      },
+      "b2f748b5044ddb0012b91d450c21d01893672b52375619f54d4410b814544e04": {
+        "client_nodes": 1,
+        "devices": [
+          {
+            "activated": "2026-12-23T05:57:21Z",
+            "device_key": "7W2dmbcuKa1rmhi8I2NrcOkoQDMx4vsuqzy-oLGmXlA",
+            "fingerprint_hash": "453a6b2c57ce5c2f5c7963d29af1a20bd9e5cda5ecbad06d0009458fa8b7de63",
+            "fingerprint_parts": {
+              "cpu": "84c6fe10b04747b7f507196618ccdfbaa2a2715b6761a2e634d3b3fc87a702e6",
+              "mac": "6da3e25bbb1f2ab4b2e4822ddb6f2a3c9a51c572ecd63042af3f30049b7b2ad5",
+              "machine_id": "5be16d59fcce6a43956199f16b4caa9ad1ef5575529664118972a5417f1540d6",
+              "os": "1c69951f2f80fe2b1d44c90e6143957ff77c0c251c7ac4d21a3f02afda6b1431",
+              "ram_gb": "93e79a598c8f71fa7e4eadd2b05a9dc220c877505a1c5890a5cbda77c15a2b9e",
+              "serial": "5fb4a1b23aa7b1f083fce1165776bc050867467a5edabf6b11c1b435b1c9e238"
+            }
+          }
+        ],
+        "expires": "2026-12-24T23:59:59Z",
+        "max_devices": 1,
+        "product": "Novard Crest",
+        "status": "active",
+        "updated": "2026-12-23T05:57:21Z"
       }
     },
-    "seq": 4,
-    "signed_at": "2026-12-23T05:25:13Z",
+    "seq": 5,
+    "signed_at": "2026-12-23T05:57:21Z",
     "type": "novard.registry",
     "v": 1
   },
-  "sig": "PWSpjNVYEwMbt6bCqp8GACLym5E-uei02Iwxab_7E1UVauRvJh6XfMX2Y5L6olsK5mDtXxu5s-4Cip_Fm4JiCQ"
+  "sig": "vpPTTzEyeiawQKXfAreOhKxr0gWkqYL4s4fa0HNgWyCyN9MsDJtxyUr_S2vhNUfkJu2F7KThmRyEHbRkKfL_AA"
 }
