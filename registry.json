@@ -31,14 +31,14 @@
         "expires": "2026-12-24T23:59:59Z",
         "max_devices": 1,
         "product": "Novard Crest",
-        "status": "active",
-        "updated": "2026-12-23T05:57:21Z"
+        "status": "revoked",
+        "updated": "2026-12-23T06:36:39Z"
       }
     },
-    "seq": 5,
-    "signed_at": "2026-12-23T05:57:21Z",
+    "seq": 6,
+    "signed_at": "2026-12-23T06:36:39Z",
     "type": "novard.registry",
     "v": 1
   },
-  "sig": "vpPTTzEyeiawQKXfAreOhKxr0gWkqYL4s4fa0HNgWyCyN9MsDJtxyUr_S2vhNUfkJu2F7KThmRyEHbRkKfL_AA"
+  "sig": "H4LWnEIhKFyNsj3uHPIbNRTsvcPWRjJwK3SCcQOTqf8agYmRrXxPPfcM6ElX-HEM5j6rWbfmYvaqUoWx4chaDg"
 }
