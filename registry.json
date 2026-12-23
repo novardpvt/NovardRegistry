@@ -4,32 +4,18 @@
     "entries": {
       "05120747e14c2f17cdfcd5f951d30ed0c2f58560ebe59dd607422421bd7989af": {
         "client_nodes": 0,
-        "devices": [
-          {
-            "activated": "2026-12-22T08:00:22Z",
-            "device_key": "sW0P_WrJS1pmPasU5TW_vISxQXxunGB7VEwBrpnzfww",
-            "fingerprint_hash": "c3c1a0dcc8e397df5611a73f95c70942a66ae2e6fa83c45c31d603dee20ca288",
-            "fingerprint_parts": {
-              "cpu": "f915fcbddceb16d32c421ea1711684c74386892c413ec13105ebc3c70bc7d449",
-              "mac": "8c6c62d915b140ff97a464942eb620d498c2e91590540c2507d625aa7f77120c",
-              "machine_id": "417c58a6545d4f6e9b128dee52615a116dbf346f026194466057129fa3a0c600",
-              "os": "5ec0f787e266d8e0780cfbbbecb089d3e4802de3bf8592d3dba5d96eab804c06",
-              "ram_gb": "16483420bf328b59a41b93d4870a8104f12350dde5e44e6b23db43c2df5df179",
-              "serial": "d1669303d7047695f152e6c34b6594e13de2e0392586f9de55b00eb94df14665"
-            }
-          }
-        ],
+        "devices": [],
         "expires": "2028-06-22T23:59:59Z",
         "max_devices": 1,
         "product": "Novard Desk",
         "status": "revoked",
-        "updated": "2026-12-22T08:33:55Z"
+        "updated": "2026-12-23T05:25:13Z"
       }
     },
-    "seq": 3,
-    "signed_at": "2026-12-22T08:33:55Z",
+    "seq": 4,
+    "signed_at": "2026-12-23T05:25:13Z",
     "type": "novard.registry",
     "v": 1
   },
-  "sig": "AJcNe8O3NK3KXEFSUgIlxhJr6qbFNjVLAkwcTayDIUo7AksgTBHP1mbUav6RGv7YePM82AaUtVojGXsq7V_NAQ"
+  "sig": "PWSpjNVYEwMbt6bCqp8GACLym5E-uei02Iwxab_7E1UVauRvJh6XfMX2Y5L6olsK5mDtXxu5s-4Cip_Fm4JiCQ"
 }
