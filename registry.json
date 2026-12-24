@@ -28,17 +28,17 @@
             }
           }
         ],
-        "expires": "2026-12-24T23:59:59Z",
+        "expires": "2027-12-24T23:59:59Z",
         "max_devices": 1,
         "product": "Novard Crest",
         "status": "active",
-        "updated": "2026-12-23T06:37:04Z"
+        "updated": "2026-12-24T05:15:52Z"
       }
     },
-    "seq": 7,
-    "signed_at": "2026-12-23T06:37:04Z",
+    "seq": 8,
+    "signed_at": "2026-12-24T05:15:52Z",
     "type": "novard.registry",
     "v": 1
   },
-  "sig": "iWEj2yUFcysE6qyiwvIAHYzP1jitHJ2TIimDyWJdpQCdNpnmRO_Ov_a90WUCnHPnq_wOLEyWVQXQpAEOI6ZlCA"
+  "sig": "mXcqTZGGrsssf35jeNLkVi8nVHSjs1wqdiQBvk2nkQqYWZoxqFyCpwd5PygzINJ_VTUad8LZj9lIOUyDUf40BQ"
 }
